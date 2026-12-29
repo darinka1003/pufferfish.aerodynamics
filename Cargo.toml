@@ -1,0 +1,22 @@
+[package]
+name = "pufferfish-aerodynamics"
+version = "0.1.0"
+edition = "2021"
+description = "A 3D incompressible flow solver and CPU renderer for a spiny pufferfish"
+publish = false
+
+[dependencies]
+ab_glyph = "0.2"
+epaint_default_fonts = "0.31"
+clap = { version = "4.5", features = ["derive"] }
+glam = "0.30"
+ndarray = "0.16"
+ndarray-npy = "0.9"
+png = "0.18"
+rayon = "1.10"
+realfft = "3.5"
+rustfft = "6.4"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"

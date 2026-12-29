@@ -1,0 +1,7 @@
+/target/
+/out/
+/puffer.png
+/puffer_clean.png
+/puffer.mp4
+*.npz
+.DS_Store
